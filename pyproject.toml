@@ -1,0 +1,22 @@
+[project]
+name = "laboratorio1-ia"
+version = "0.1.0"
+description = "Laboratorio 1 del Curso de Sistemas Inteligentes"
+authors = [
+    {name = "Damaso Guadalupe Haymar- Dayjiro"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "notebook (>=7.5.5,<8.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.3,<10.0.0)"
+]
